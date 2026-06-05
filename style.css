@@ -1,0 +1,263 @@
+.container{
+    gap: 500px;
+}
+.ball{
+    background-color: red;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-top: 100px;
+    animation: bounce 3s infinite;
+    gap: 200px;
+}
+.light{
+    background-color: yellow;
+    width: 60px;
+    height: 60px;
+    margin-top: 20px;
+    border-radius: 50%;
+    animation: light1 3s infinite;
+}
+.square{
+    width: 70px;
+    height: 70px;
+    animation: colorchange 3s infinite;
+    margin-top: 20px;
+}
+.slidein{
+    width: 70px;
+    height: 70px;
+    background-color: blue;
+    margin-top: 20px;
+    animation: slidein 2s infinite;
+}
+.runright{
+    width: 70px;
+    height: 70px;
+    margin-top: 20px;
+    background-color: green;
+    animation: runright 2s infinite;
+}
+.rotate{
+    width: 70px;
+    height: 70px;
+    background-color: blueviolet;
+    animation: rotate 1s infinite;
+}
+.spiral{
+    width: 70px;
+    height: 70px;
+    background-color: orange;
+    margin-top: 20px;
+    border-radius: 50%;
+    animation: spiral 3s infinite;
+}
+.zigzag{
+    width: 70px;
+    height: 70px;
+    margin-top: 20px;
+    background-color: red;
+    animation: zigzag 3s infinite;
+}
+.breath{
+    width: 70px;
+    height: 70px;
+    background-color: blue;
+    border-radius: 50%;
+    margin-top: 30px;
+    animation: breath 4s infinite;
+}
+.rocket{
+    width: 70px;
+    height: 70px;
+    background-color: gray;
+    margin-top: 30px;
+    animation: rocket 3s infinite;
+}
+.meteor{
+    width: 70px;
+    height: 70px;
+    margin-top: 20px;
+    background-color: orange;
+    animation: meteor 3s infinite;
+}
+.window{
+    width: 70px;
+    background-color: aqua;
+    animation: opnewindow 2s infinite;
+}
+.leaf{
+    width: 50px;
+    height: 50px;
+    background-color: green;
+    animation: leaf 3s infinite;
+}
+.clock{
+    width: 15px;
+    height: 50px;
+    margin-top: 20px;
+    animation: clock 3s infinite;
+}
+.teleport{
+    width: 50px;
+    height: 50px;
+    background-color: purple;
+    animation: teleport 2s infinite;
+}
+.card {
+    width: 100px;
+    height: 150px;
+    background-color: red;
+    margin-top: 20px;
+    animation: flip 2s infinite;
+}
+.sun {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    animation: sunrise 3s infinite;
+    margin-top: 20px;
+}
+
+
+.circle1, .circle2, .circle3 {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: blue;
+    display: inline-block;
+}
+
+.circle1 { animation: wave 1s infinite 0s; }
+.circle2 { animation: wave 1s infinite 0.3s; }
+.circle3 { animation: wave 1s infinite 0.6s; }
+
+.complex{
+    width: 50px;
+    height: 50px;
+    animation: complex 3s infinite;
+    margin-top: 50px;
+}
+@keyframes bounce {
+   0%{
+    transform: translateY(0px);
+   } 
+   25%{
+    transform: translateY(-100px);
+   }
+   50%{
+    transform: translateY(0px);
+   }
+   75%{
+    transform: translateY(-50px);
+   }
+   100%{
+    transform: translateY(0px);
+   }
+}
+@keyframes light1{
+0%{ opacity: 1;}
+50%{
+    opacity: 02;
+}
+100%{
+    opacity: 1;
+}
+}
+@keyframes colorchange{
+    0%{background-color: red;}
+    25%{ background-color: blue;}
+    50%{
+        background-color: green;
+    }
+    75%{ background-color: yellow;}
+    100%{ background-color: red;}
+}
+@keyframes slidein{
+0%{ transform: translateX(-300px);}
+100%{ transform: translateX(0px);}
+}
+@keyframes runright{
+0%{ transform: translateX(0px) ; opacity: 0;}
+100%{transform: translateX(400px); opacity: 1;}
+}
+@keyframes rotate{
+0%{ transform: rotate(-20deg);}
+50%{transform: rotate(20deg);}
+100%{ transform: rotate(-20deg);}
+}
+@keyframes spiral{
+0%{ transform: translateX(0px); rotate:(0deg);scale: 1;}
+50%{ transform: translateX(200px); rotate:(180deg);scale: 1.5;}
+100%{ transform: translateX(400px); rotate:(360deg);scale: 2;}
+}
+@keyframes zigzag{
+0%{transform: translate(0px, 0px);}
+25%{transform: translate(100px, 0px);}
+50%{transform: translate(100px, 100px);}
+100%{transform: translate(200px, 0px);}
+}
+@keyframes breath {
+0%{ transform: scale(1);}
+50%{ transform: scale(1.5);}
+100%{ transform: scale(1);}
+}
+@keyframes rocket{
+    0%{transform:translateY(0px);scale:(1); opacity: 1;}
+100%{transform:translateY(-500px);scale:(0.2); opacity: 0;}
+}
+@keyframes meteor{
+    0%{ transform: translate(0px,0px); rotate:(0deg);}
+    100%{ transform: translate(400px,400px); rotate:(360deg);}
+}
+@keyframes openwindow{
+0%{ width: 0px;}
+100%{ width: 300px;}
+}
+@keyframes leaf{
+0%{ transform:  translate(0px,0px); rotate: (0deg); opacity: 1; }
+25%{ transform:  translate(50px,50px); rotate: (-45deg); opacity: 1; }
+50%{ transform:  translate(-50px,200px); rotate: (-45deg); opacity: 1; }
+100%{ transform:  translate(0px,400px); rotate: (0deg); opacity: 0; }
+}
+@keyframes clock{
+    0%{transform: rotate(0deg);}
+    100%{transform: rotate(360deg);}
+}
+@keyframes runtext{
+    0%{
+        transform: translateX(-300px);
+    }
+     50%{
+        transform: translateX(0px);
+    }
+     100%{
+        transform: translateX(300px);
+    }
+}
+@keyframes teleport{
+    0% { opacity: 0; transform: translate(0px, 0px); }
+    25% { opacity: 1; transform: translate(0px, 0px); }
+    75% { opacity: 1; transform: translate(200px, 0px); }
+    100% { opacity: 0; transform: translate(200px, 0px); }
+}
+@keyframes flip {
+    0% { transform: rotateY(0deg); }
+    100% { transform: rotateY(180deg); }
+}
+@keyframes sunrise {
+    0% { transform: translateY(200px); background-color: yellow; }
+    100% { transform: translateY(0px); background-color: orange; }
+}
+@keyframes wave {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.5); }
+    100% { transform: scale(1); }
+}
+@keyframes complex {
+    0% { transform: translate(0px, 0px) rotate(0deg) scale(0.5); background-color: red; opacity: 1; }
+    25% { transform: translate(100px, -100px) rotate(180deg) scale(1); background-color: blue; opacity: 1; }
+    50% { transform: translate(200px, -200px) rotate(360deg) scale(1.5); background-color: green; opacity: 1; }
+    75% { transform: translate(300px, -300px) rotate(540deg) scale(2); background-color: yellow; opacity: 1; }
+    100% { transform: translate(400px, -400px) rotate(720deg) scale(2); background-color: purple; opacity: 0; }
+}
